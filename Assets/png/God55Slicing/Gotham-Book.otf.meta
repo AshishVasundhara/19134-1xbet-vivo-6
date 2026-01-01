@@ -1,0 +1,23 @@
+fileFormatVersion: 2
+guid: 66177ac78cf42479398757b35ecc6c43
+TrueTypeFontImporter:
+  externalObjects: {}
+  serializedVersion: 4
+  fontSize: 16
+  forceTextureCase: -2
+  characterSpacing: 0
+  characterPadding: 1
+  includeFontData: 1
+  fontNames:
+  - Gotham
+  fallbackFontReferences:
+  - {fileID: 12800000, guid: a4200d1377673453694f9b0f54d95dc3, type: 3}
+  - {fileID: 12800000, guid: f3d4097de777347ba9d00ecc8704c5b2, type: 3}
+  customCharacters: 
+  fontRenderingMode: 0
+  ascentCalculationMode: 1
+  useLegacyBoundsCalculation: 0
+  shouldRoundAdvanceValue: 1
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
